@@ -1,0 +1,12 @@
+# Allowlist: ignore everything, then allow only files that are safe to publish.
+# Game executables, dumps and extracted data stay private unless added here.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/NOTES.md
+!/patch_siedler3.py
+!/wine-settings.reg
+!/src/
+/src/*
+!/src/*.py
