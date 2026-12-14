@@ -4,7 +4,7 @@
 > GOG. It is **not** meant for the Ubisoft versions (History Edition, Ubisoft Connect). The patcher checks
 > the file and refuses anything else.
 
-![The Settlers III running at 1920x1080](screenshot 1920x1080.jpg)
+![The Settlers III running at 1920x1080](screenshot-1920x1080.jpg)
 
 A patch for `S3.EXE` of the **GOG** version of *The Settlers III – Ultimate Collection*. In a running
 game, **F1, F2 and F3** switch between **1920x1080, 3200x1800 and 3840x2160**. Made and tested on Linux.
